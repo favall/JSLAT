@@ -81,6 +81,7 @@ Liste avec les articles de François des Alpes : <a href="FrancoisDesAlpes.php" 
 <h2>Après la vente</h2>	
 Liste avec l'intégralité des vendeurs Slat : <a href="liste_ventes.php" target="_blank">liste_ventes.php</a><br>
 Permet d'afficher tout un tas de chose, en particlier pour Katia (notamment le montant à verser aux vendeurs après la vente)<br>
+Téléchargement direct de l'excel : <a href="generate_excel_katia.php" target="_blank">generate_excel_katia.php</a><br>
 <br>
 
 
