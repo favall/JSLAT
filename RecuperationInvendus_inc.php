@@ -14,7 +14,19 @@ if ($objet === '') { die("L'objet du mail est vide."); }
 if ($to === '') { die("Aucun destinataire n'a été renseigné."); }
 if ($message === '') { die("Le message est vide."); }
 
-include('variables.php');
+require_once __DIR__ . '/variables.php';
+
+// Vérification explicite de la configuration SMTP chargée depuis variables.php
+$constantesSMTP = ['SMTP_HOST', 'SMTP_PORT', 'SMTP_USER', 'SMTP_PASS', 'SMTP_FROM', 'SMTP_FROM_NAME'];
+foreach ($constantesSMTP as $constanteSMTP) {
+    if (!defined($constanteSMTP) || trim((string) constant($constanteSMTP)) === '') {
+        die("Configuration SMTP absente ou vide dans variables.php : " . $constanteSMTP);
+    }
+}
+if (!filter_var(SMTP_FROM, FILTER_VALIDATE_EMAIL)) {
+    die("Adresse d'expéditeur invalide dans variables.php (SMTP_FROM) : " . htmlspecialchars((string) SMTP_FROM, ENT_QUOTES, 'UTF-8'));
+}
+
 require_once __DIR__ . '/inc/PHPMailer/src/Exception.php';
 require_once __DIR__ . '/inc/PHPMailer/src/PHPMailer.php';
 require_once __DIR__ . '/inc/PHPMailer/src/SMTP.php';
