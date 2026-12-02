@@ -68,6 +68,8 @@ h1 {
             case 'Chaussures Alpin':
             case 'Chaussures Snowboard':
             case 'Chaussures Rando':
+            case 'Chaussures télémark':
+            case 'Chaussures fond':
                addOption(tailleArticle, '', '');
 					addOption(tailleArticle, '27 (EU) / 17 (MP)', '27 (EU) / 17 (MP)');
 					addOption(tailleArticle, '28 (EU) / 17,5 (MP)', '28 (EU) / 17,5 (MP)');
