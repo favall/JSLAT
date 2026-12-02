@@ -1,19 +1,7 @@
 <?php
-require_once('inc/phpqrcode/qrlib.php');
-include('variables.php');
-
-use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\Exception;
-
-require_once __DIR__ . '/inc/PHPMailer/src/Exception.php';
-require_once __DIR__ . '/inc/PHPMailer/src/PHPMailer.php';
-require_once __DIR__ . '/inc/PHPMailer/src/SMTP.php';
-
 include('connection.php');
-require_once 'inc/functions.php';
 
-date_default_timezone_set('Europe/Paris');
-setlocale(LC_TIME, 'fr_FR.utf8','fra');
+require_once __DIR__ . '/variables.php';
 
 $sqlmail = "SELECT DISTINCT `emailPerso`
             FROM `VenteSLAT`
