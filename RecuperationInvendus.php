@@ -1,7 +1,6 @@
 <?php
 include('connection.php');
-
-require_once __DIR__ . '/variables.php';
+include('variables.php');
 
 $sqlmail = "SELECT DISTINCT `emailPerso`
             FROM `VenteSLAT`
