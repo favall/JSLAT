@@ -1,7 +1,19 @@
 <?php
-include('connection.php');
+require_once('inc/phpqrcode/qrlib.php');
+include('variables.php');
 
-$date_retour = "Du mardi 08/12/26 au jeudi 10/12/2026, de 11h30 à 14h00 et de 16h00 à 18h00";
+use PHPMailer\PHPMailer\PHPMailer;
+use PHPMailer\PHPMailer\Exception;
+
+require_once __DIR__ . '/inc/PHPMailer/src/Exception.php';
+require_once __DIR__ . '/inc/PHPMailer/src/PHPMailer.php';
+require_once __DIR__ . '/inc/PHPMailer/src/SMTP.php';
+
+include('connection.php');
+require_once 'inc/functions.php';
+
+date_default_timezone_set('Europe/Paris');
+setlocale(LC_TIME, 'fr_FR.utf8','fra');
 
 $sqlmail = "SELECT DISTINCT `emailPerso`
             FROM `VenteSLAT`
