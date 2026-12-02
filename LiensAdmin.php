@@ -73,7 +73,6 @@ Génère les fiches, prêtes à être imprimées pour l'intégralité des articl
 <h2>Le jour de la vente</h2>
 Lien vers la caisse : <a href="caisse.php" target="_blank">caisse.php</a><br>
 Lien vers l'inventaire : <a href="inventaire.php" target="_blank">inventaire.php</a><br>
-QRCode pour accéder à ce lien : <a href="qr-code_inventaire.png" target="_blank">qr-code_inventaire.png</a><br>
 <br>
 Liste avec les articles de François des Alpes : <a href="FrancoisDesAlpes.php" target="_blank">FrancoisDesAlpes.php</a><br>
 <br>
