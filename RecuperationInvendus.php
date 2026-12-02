@@ -27,7 +27,7 @@ $objet_defaut = 'Matériel Invendu - Journées SLAT - Dates de récupération';
 $message_defaut = "Bonjour,\n\n"
     . "Merci d'avoir participé aux Journées SLAT en déposant votre matériel à la vente.\n\n"
     . "Malheureusement, une partie ou la totalité de vos articles n'a pas trouvé preneur. Nous vous invitons donc à venir récupérer vos invendus à l'Espace CSE, situé au 22 chemin de Garric à Toulouse.\n"
-    . "Nous vous accueillerons aux dates suivantes : " . $date_retour . "\n"
+    . "Nous vous accueillerons aux dates suivantes : " . $date_retour . ".\n"
     . "Nous espérons que cette opération vous a apporté satisfaction et nous vous remercions pour votre confiance.\n"
     . "Au plaisir de vous retrouver prochainement lors de nos activités et événements.\n"
     . "Bien cordialement,\n\n"
