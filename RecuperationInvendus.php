@@ -12,7 +12,7 @@ if (!$resultmail) {
     die("Erreur SQL VenteSLAT : " . mysqli_error($bdd));
 }
 
-$emails = [];
+$emails = ['contact.slat@cseairbus.com'];
 while ($rowmail = mysqli_fetch_assoc($resultmail)) {
     $adresse = trim((string) $rowmail['emailPerso']);
     if ($adresse !== '' && filter_var($adresse, FILTER_VALIDATE_EMAIL)) {
