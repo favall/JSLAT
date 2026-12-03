@@ -75,8 +75,9 @@ try {
     $mail->addEmbeddedImage($logoPath, 'logo_slat', 'logomail.png', 'base64', 'image/png');
 
     $logoHTML = '<div style="margin-top:24px;">'
-        . '<img src="cid:logo_slat" alt="Logo SLAT" style="display:block;width:360px;max-width:100%;max-height:200px;height:auto;border:0;">'
-        . '</div>';
+    . '<img src="cid:logo_slat" width="360" alt="Logo SLAT" '
+    . 'style="display:block;width:360px;max-width:100%;height:auto;border:0;">'
+    . '</div>';
 
     $mail->Subject = $objet;
     $mail->WordWrap = 50;
