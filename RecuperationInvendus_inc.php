@@ -72,7 +72,7 @@ try {
     if (!is_file($logoPath) || !is_readable($logoPath)) {
         throw new Exception("Le fichier logo.jpg est introuvable ou illisible dans le dossier du script.");
     }
-    $mail->addEmbeddedImage($logoPath, 'logo_slat', 'logo.jpg', 'base64', 'image/jpeg');
+    $mail->addEmbeddedImage($logoPath, 'logo_slat', 'logomail.png', 'base64', 'image/png');
 
     $logoHTML = '<div style="margin-top:24px;">'
         . '<img src="cid:logo_slat" alt="Logo SLAT" style="display:block;max-width:180px;max-height:100px;width:auto;height:auto;border:0;">'
