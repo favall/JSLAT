@@ -60,14 +60,31 @@ try {
         throw new Exception("Aucune adresse email valide n'a été trouvée.");
     }
 
-    $messageHTML = nl2br(htmlspecialchars($message, ENT_QUOTES, 'UTF-8'));
+    // On échappe tout le contenu, puis on réactive uniquement les balises <strong> exactes.
+    // Cela permet le gras sans autoriser l'injection d'autres balises HTML ou d'attributs.
+    $messageEchappe = htmlspecialchars($message, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+    $messageHTML = preg_replace('/&lt;(\/?strong)&gt;/i', '<$1>', $messageEchappe);
+    $messageHTML = nl2br($messageHTML, false);
+
+    // Logo intégré dans le corps du mail (CID), et non envoyé comme pièce jointe classique.
+    // Placer logo.jpg dans le même dossier que ce script.
+    $logoPath = __DIR__ . '/logo.jpg';
+    if (!is_file($logoPath) || !is_readable($logoPath)) {
+        throw new Exception("Le fichier logo.jpg est introuvable ou illisible dans le dossier du script.");
+    }
+    $mail->addEmbeddedImage($logoPath, 'logo_slat', 'logo.jpg', 'base64', 'image/jpeg');
+
+    $logoHTML = '<div style="margin-top:24px;">'
+        . '<img src="cid:logo_slat" alt="Logo SLAT" style="display:block;max-width:180px;max-height:100px;width:auto;height:auto;border:0;">'
+        . '</div>';
+
     $mail->Subject = $objet;
     $mail->WordWrap = 50;
     $mail->isHTML(true);
     $mail->Body = '<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"></head>'
         . '<body style="margin:0;padding:20px;background:#fff;color:#222;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;">'
-        . '<div style="max-width:700px;margin:0 auto;">' . $messageHTML . '</div></body></html>';
-    $mail->AltBody = $message;
+        . '<div style="max-width:700px;margin:0 auto;">' . $messageHTML . $logoHTML . '</div></body></html>';
+    $mail->AltBody = strip_tags($message);
 
     $mail->send();
     $message_resultat = "Message bien envoyé à " . $nbDestinataires . " destinataire(s) en copie cachée.";
