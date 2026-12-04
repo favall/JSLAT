@@ -81,7 +81,9 @@ Liste avec les articles de François des Alpes : <a href="FrancoisDesAlpes.php" 
 Liste avec l'intégralité des vendeurs Slat : <a href="liste_ventes.php" target="_blank">liste_ventes.php</a><br>
 Téléchargement direct de l'excel : <a href="generate_excel_katia.php" target="_blank">generate_excel_katia.php</a><br>
 <br>
-Lien pour envoyer un mail aux invendus : <a href="RecuperationInvendus.php" target="_blank">RecuperationInvendus.php</a>
+Lien pour envoyer un mail aux vendeurs (Invendus only) : <a href="RecuperationInvendus.php" target="_blank">RecuperationInvendus.php</a><br>
+<br>
+Lien pour envoyer un mail aux vendeurs (Vendus only) : <a href="MessageVendus.php" target="_blank">MessageVendus.php</a><br><br>
 <br>
 
 
