@@ -74,12 +74,12 @@ function transformerSourceImageEmail($src, $mail, &$compteurImages, &$tailleTota
 
     if ($src === 'logo.jpg' || $src === './logo.jpg') {
         if (!is_file($logoPath) || !is_readable($logoPath)) {
-            throw new Exception("Le fichier logo.jpg est introuvable ou illisible dans le dossier du script.");
+            throw  Exception("Le fichier logo.jpg est introuvable ou illisible dans le dossier du script.");
         }
         if (!$logoAjoute) {
             $infosLogo = @getimagesize($logoPath);
             if ($infosLogo === false || empty($infosLogo['mime'])) {
-                throw new Exception("Le fichier logo.jpg n'est pas une image valide.");
+                throw  Exception("Le fichier logo.jpg n'est pas une image valide.");
             }
             $extensionsLogo = array('image/jpeg' => 'jpg', 'image/png' => 'png', 'image/gif' => 'gif');
             $extensionLogo = isset($extensionsLogo[$infosLogo['mime']]) ? $extensionsLogo[$infosLogo['mime']] : 'img';
@@ -96,11 +96,11 @@ function transformerSourceImageEmail($src, $mail, &$compteurImages, &$tailleTota
             return false;
         }
         if (strlen($binary) > 2 * 1024 * 1024) {
-            throw new Exception("Une image insérée dépasse la limite autorisée de 2 Mo.");
+            throw  Exception("Une image insérée dépasse la limite autorisée de 2 Mo.");
         }
         $tailleTotaleImages += strlen($binary);
         if ($tailleTotaleImages > 4 * 1024 * 1024) {
-            throw new Exception("Le poids total des images insérées dépasse la limite autorisée de 4 Mo.");
+            throw  Exception("Le poids total des images insérées dépasse la limite autorisée de 4 Mo.");
         }
         if (!function_exists('getimagesizefromstring')) {
             throw new Exception("La fonction de validation des images est indisponible sur ce serveur.");
@@ -402,7 +402,7 @@ try {
 <div class="page">
     <h1>Envoi des dates de récupération</h1>
     <div class="resultat"><?php echo htmlspecialchars($message_resultat, ENT_QUOTES, 'UTF-8'); ?></div>
-    <a href="RecuperationInvendus_new.php" class="retour">Retour au formulaire</a>
+    <a href="RecuperationInvendus_.php" class="retour">Retour au formulaire</a>
 </div>
 </body>
 </html>
