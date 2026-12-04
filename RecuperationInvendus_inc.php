@@ -387,7 +387,7 @@ try {
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Envoi des dates de récupération</title>
+    <title>Message aux vendeurs</title>
     <style>
         * { box-sizing: border-box; }
         body { margin: 0; padding: 30px 0; background: #f2f2f2; color: #222; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 17px; line-height: 1.5; }
@@ -400,9 +400,8 @@ try {
 </head>
 <body>
 <div class="page">
-    <h1>Envoi des dates de récupération</h1>
+    <h1>Message aux vendeurs</h1>
     <div class="resultat"><?php echo htmlspecialchars($message_resultat, ENT_QUOTES, 'UTF-8'); ?></div>
-    <a href="RecuperationInvendus_.php" class="retour">Retour au formulaire</a>
 </div>
 </body>
 </html>
