@@ -41,7 +41,7 @@ $message_defaut = '<p>Bonjour,</p>'
     . '05 25 63 12 20<br>'
     . '31 chemin de Garric<br>'
     . '31200 Toulouse</p>'
-    . '<p style="margin-top:24px;"><img src="logo.jpg" width="360" alt="Logo SLAT" '
+    . '<p style="margin-top:24px;"><img src="logo.jpg" width="200" alt="Logo SLAT" '
     . 'style="display:block;width:360px;max-width:100%;height:auto;border:0;"></p>';
 ?>
 <!DOCTYPE html>
