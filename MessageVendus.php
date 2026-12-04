@@ -23,7 +23,7 @@ $emails = array_values(array_unique($emails));
 $mail = implode(';', $emails);
 mysqli_close($bdd);
 
-$objet_defaut = 'Matériel Vendu - Journées SLAT -paiement';
+$objet_defaut = 'Matériel Vendu - Journées SLAT - paiement';
 
 // Le contenu est directement du HTML afin de conserver la mise en forme dans l'éditeur.
 // Le logo reste une image locale dans l'éditeur ; le script d'envoi la convertira en image CID.
@@ -45,7 +45,7 @@ $message_defaut = '<p>Bonjour,</p>'
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matériel Vendu - Journées SLAT -paiement</title>
+    <title>Matériel Vendu - Journées SLAT - paiement</title>
     <style>
         * { box-sizing: border-box; }
         html { font-size: 16px; }
@@ -84,7 +84,7 @@ $message_defaut = '<p>Bonjour,</p>'
 </head>
 <body>
 <div class="page">
-    <h1>Récupération du matériel invendu</h1>
+    <h1>Matériel Vendu - Journées SLAT</h1>
     <form id="mailForm" method="post" action="RecuperationInvendus_inc.php">
         <div class="form-group">
             <label for="objet">Objet</label>
