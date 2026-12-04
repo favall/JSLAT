@@ -89,7 +89,7 @@ $message_defaut = '<p>Bonjour,</p>'
 <body>
 <div class="page">
     <h1>Récupération du matériel invendu</h1>
-    <form id="mailForm" method="post" action="RecuperationInvendus_new_inc.php">
+    <form id="mailForm" method="post" action="RecuperationInvendus_inc.php">
         <div class="form-group">
             <label for="objet">Objet</label>
             <input type="text" id="objet" name="objet" value="<?php echo htmlspecialchars($objet_defaut, ENT_QUOTES, 'UTF-8'); ?>" required>
