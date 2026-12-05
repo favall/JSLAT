@@ -49,7 +49,7 @@ $message_defaut = '<p>Bonjour,</p>'
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Récupération du matériel invendu</title>
+    <title>Vente d'occasion du Slat</title>
     <style>
         * { box-sizing: border-box; }
         html { font-size: 16px; }
