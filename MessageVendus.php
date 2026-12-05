@@ -23,7 +23,7 @@ $emails = array_values(array_unique($emails));
 $mail = implode(';', $emails);
 mysqli_close($bdd);
 
-$objet_defaut = 'Matériel Vendu - Journées SLAT - paiement';
+$objet_defaut = 'Journées SLAT - Matériel Vendu - paiement';
 
 // Le contenu est directement du HTML afin de conserver la mise en forme dans l'éditeur.
 // Le logo reste une image locale dans l'éditeur ; le script d'envoi la convertira en image CID.
