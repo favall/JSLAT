@@ -38,14 +38,14 @@ $message_defaut = '<p>Bonjour,</p>'
     . '31 chemin de Garric<br>'
     . '31200 Toulouse</p>'
     . '<p style="margin-top:24px;"><img src="logo.jpg" width="200" alt="Logo SLAT" '
-    . 'style="display:block;width:360px;max-width:100%;height:auto;border:0;"></p>';
+    . 'style="display:block;width:200px;max-width:100%;height:auto;border:0;"></p>';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matériel Vendu - Journées SLAT - paiement</title>
+    <title>Vente d'occasion du Slat</title>
     <style>
         * { box-sizing: border-box; }
         html { font-size: 16px; }
@@ -84,7 +84,7 @@ $message_defaut = '<p>Bonjour,</p>'
 </head>
 <body>
 <div class="page">
-    <h1>Matériel Vendu - Journées SLAT</h1>
+    <h1>Pour envoyer un message aux personnes avec des articles vendus</h1>
     <form id="mailForm" method="post" action="RecuperationInvendus_inc.php">
         <div class="form-group">
             <label for="objet">Objet</label>
