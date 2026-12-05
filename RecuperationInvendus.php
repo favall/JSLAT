@@ -88,7 +88,7 @@ $message_defaut = '<p>Bonjour,</p>'
 </head>
 <body>
 <div class="page">
-    <h1>Récupération du matériel invendu</h1>
+    <h1>Pour envoyer un message aux personnes avec des articles invendus</h1>
     <form id="mailForm" method="post" action="RecuperationInvendus_inc.php">
         <div class="form-group">
             <label for="objet">Objet</label>
